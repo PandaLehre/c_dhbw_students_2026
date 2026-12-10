@@ -1,0 +1,8 @@
+# Gebaute Programme und Hilfsdateien gehoeren nicht ins Repository
+tests
+*.exe
+*.out
+*.o
+build/
+.vscode/
+ps06_test_*
