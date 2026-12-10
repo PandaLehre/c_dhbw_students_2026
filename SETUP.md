@@ -60,6 +60,20 @@ gcc --version
 gdb --version
 ```
 
+### Richtigen Compiler prüfen
+
+Sind mehrere Compiler installiert (zum Beispiel zusätzlich MSYS2 oder MinGW), muss der gcc aus Cygwin zuerst gefunden werden. Prüfen Sie das in PowerShell:
+
+```powershell
+where.exe gcc
+```
+
+In PowerShell ist `where` ohne `.exe` ein anderer Befehl und gibt nichts aus.
+
+Ganz oben muss `C:\cygwin64\bin\gcc.exe` stehen. Steht dort ein anderer gcc, etwa `C:\msys64\ucrt64\bin\gcc.exe`, verschieben Sie in der Umgebungsvariable `PATH` den Eintrag `C:\cygwin64\bin` nach oben und starten VS Code neu.
+
+Warum das wichtig ist: Nur mit dem Cygwin-gcc erkennen die Tests der Problem-Sets Endlosschleifen und brechen nach 2 Sekunden ab. Mit einem anderen gcc bleibt das Programm in so einem Fall einfach hängen.
+
 ---
 
 ## Installation & Setup von Visual Studio Code
