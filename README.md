@@ -31,6 +31,13 @@ gcc *.c -o tests
 ./tests
 ```
 
+In PowerShell wird `*.c` nicht automatisch durch die Dateiliste ersetzt. Verwenden Sie dort:
+
+```powershell
+gcc (Get-ChildItem *.c).Name -o tests
+./tests
+```
+
 Die Ausgabe zeigt pro Aufgabe `[ OK ]` oder `[FAIL]`. Eine einzelne Aufgabe testen Sie so (hier Aufgabe 07):
 
 In der Bash (Cygwin-Terminal, Linux, macOS):
