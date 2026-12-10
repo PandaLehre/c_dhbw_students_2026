@@ -33,9 +33,20 @@ gcc *.c -o tests
 
 Die Ausgabe zeigt pro Aufgabe `[ OK ]` oder `[FAIL]`. Eine einzelne Aufgabe testen Sie so (hier Aufgabe 07):
 
+In der Bash (Cygwin-Terminal, Linux, macOS):
+
 ```bash
 MT_ONLY=07 ./tests
 ```
+
+In PowerShell (Standard-Terminal von VS Code unter Windows):
+
+```powershell
+$env:MT_ONLY="07"; ./tests
+Remove-Item Env:MT_ONLY
+```
+
+Die zweite Zeile hebt die Einschränkung wieder auf, danach laufen wieder alle Tests.
 
 Sichern Sie Ihren Stand regelmäßig in Ihrem Fork:
 

@@ -1,7 +1,7 @@
 
 # Setup-Anleitung - DHBW Kurs INF1004
 
-*(Windows Setup mit Cygwin & Visual Studio Code - entspricht dem Setup während der Prüfung)*
+*(Windows-Setup mit Cygwin & Visual Studio Code. In der Prüfung arbeiten Sie an Ubuntu-Rechnern mit VS Code und `gcc`; die Bedienung ist dieselbe.)*
 
 ---
 
