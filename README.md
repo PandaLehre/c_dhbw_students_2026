@@ -72,3 +72,9 @@ Für das Lösen der Aufgaben gibt es keine Punkte. Zusatzpunkte auf die Prüfung
 - also bis zu 10 Zusatzpunkte.
 
 Eine Vorstellung dauert etwa 5 Minuten: eigene Lösung am Beamer zeigen, die Tests laufen lassen, die Idee erklären.
+
+## Weitere Inhalte
+
+| Ordner | Inhalt |
+|---|---|
+| `T1_BASICS/live/` usw. | Vorlagen zum Mitschreiben im Live-Coding, ein Ordner pro Termin |

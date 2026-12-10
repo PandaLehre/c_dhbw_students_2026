@@ -6,3 +6,5 @@ tests
 build/
 .vscode/
 ps06_test_*
+T*/live/*
+!T*/live/*.c
